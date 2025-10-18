@@ -1,0 +1,15 @@
+#!/bin/bash
+
+if (( $# < 2 )); then
+  echo "kubectl greetings delete <releasename> <namespace>"
+  exit 0
+fi
+
+# Requirement 4.1
+release=$1
+
+# Requirement 4.2
+namespace=$2
+
+# Requirement 4.3
+helm delete $release -n $namespace

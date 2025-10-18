@@ -1,0 +1,7 @@
+# Requirement 2.0
+IMAGE: "jkm3488-assignment3:latest"
+
+# Add variables (Requirement 2.1)
+REPLICAS: 1
+GREETING: "Hello from greetings"
+NODE_PORT: 32000
